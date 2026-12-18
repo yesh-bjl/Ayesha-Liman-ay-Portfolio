@@ -152,3 +152,8 @@ a{color:inherit}
   .pager .pt{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+
+/* about: CV artwork */
+.about-cv{padding:clamp(32px,5vw,72px) 0}
+.about-cv figure{max-width:900px;margin:0 auto}
+.about-cv img{width:100%;height:auto}
